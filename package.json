@@ -1,0 +1,17 @@
+{
+  "name": "stunning-build",
+  "version": "1.0.0",
+  "description": "Landing page where users describe an app to build, pick integrations, and get an AI-generated plan.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
